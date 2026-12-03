@@ -52,6 +52,7 @@ Meet the former lab members who have helped drive our science forward.
 ## Current and Prior Support
 
 {% capture content %}
+[![NIH NINDS](/images/ninds-logo-1.png)](https://www.ninds.nih.gov/)
 
 [![Edward Mallinckrodt, Jr. Foundation](/images/emjf2.jpg)](https://emallinckrodtfoundation.org/)
 
