@@ -1,6 +1,6 @@
 ---
 name: Jared Cregg
-image: images/jared3.jpg
+image: images/jared4.jpg
 role: pi
 group: team
 aliases:
